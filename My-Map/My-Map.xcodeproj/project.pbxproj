@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D055DBB62D575F610016D221 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D055DBB02D575F610016D221 /* Preview Assets.xcassets */; };
+		D055DBB72D575F610016D221 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D055DBB22D575F610016D221 /* Assets.xcassets */; };
+		D055DBB82D575F610016D221 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBB32D575F610016D221 /* ContentView.swift */; };
+		D055DBB92D575F610016D221 /* My_MapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBB42D575F610016D221 /* My_MapApp.swift */; };
+		D055DBBE2D575FEE0016D221 /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBBD2D575FE40016D221 /* Location.swift */; };
+		D055DBC12D5760EA0016D221 /* LocationsDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBC02D5760EA0016D221 /* LocationsDataService.swift */; };
+		D055DBC32D576A540016D221 /* LocationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBC22D576A540016D221 /* LocationsView.swift */; };
+		D055DBC52D5772860016D221 /* LocationsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBC42D5772860016D221 /* LocationsViewModel.swift */; };
+		D055DBC72D59A4CB0016D221 /* LocationsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D055DBC62D59A4CB0016D221 /* LocationsListView.swift */; };
+		D08C48812D74155C003A76D0 /* LocationPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08C48802D74155C003A76D0 /* LocationPreviewView.swift */; };
+		D0A660372D7C7FD80059AEE6 /* LocationMapAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A660362D7C7FD80059AEE6 /* LocationMapAnnotationView.swift */; };
+		D0A660392D85BE8A0059AEE6 /* LocationsDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A660382D85BE8A0059AEE6 /* LocationsDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BBDBADFF2F0D14D40050114C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D0037DD62D397FDB009B6234 /* My-Map.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "My-Map.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D055DBB02D575F610016D221 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D055DBB22D575F610016D221 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D055DBB32D575F610016D221 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D055DBB42D575F610016D221 /* My_MapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = My_MapApp.swift; sourceTree = "<group>"; };
+		D055DBBD2D575FE40016D221 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		D055DBC02D5760EA0016D221 /* LocationsDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsDataService.swift; sourceTree = "<group>"; };
+		D055DBC22D576A540016D221 /* LocationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsView.swift; sourceTree = "<group>"; };
+		D055DBC42D5772860016D221 /* LocationsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsViewModel.swift; sourceTree = "<group>"; };
+		D055DBC62D59A4CB0016D221 /* LocationsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsListView.swift; sourceTree = "<group>"; };
+		D08C48802D74155C003A76D0 /* LocationPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationPreviewView.swift; sourceTree = "<group>"; };
+		D0A660362D7C7FD80059AEE6 /* LocationMapAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationMapAnnotationView.swift; sourceTree = "<group>"; };
+		D0A660382D85BE8A0059AEE6 /* LocationsDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D0037DD32D397FDB009B6234 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D0037DCD2D397FDA009B6234 = {
+			isa = PBXGroup;
+			children = (
+				D055DBB52D575F610016D221 /* My-Map */,
+				D0037DD72D397FDB009B6234 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0037DD72D397FDB009B6234 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D0037DD62D397FDB009B6234 /* My-Map.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D055DBB12D575F610016D221 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D055DBB02D575F610016D221 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D055DBB52D575F610016D221 /* My-Map */ = {
+			isa = PBXGroup;
+			children = (
+				BBDBADFF2F0D14D40050114C /* Info.plist */,
+				D055DBB42D575F610016D221 /* My_MapApp.swift */,
+				D055DBB32D575F610016D221 /* ContentView.swift */,
+				D055DBBF2D5760BC0016D221 /* DataServices */,
+				D055DBBB2D575F7D0016D221 /* Views */,
+				D055DBBC2D575F840016D221 /* ViewModels */,
+				D055DBBA2D575F670016D221 /* Models */,
+				D055DBB22D575F610016D221 /* Assets.xcassets */,
+				D055DBB12D575F610016D221 /* Preview Content */,
+			);
+			path = "My-Map";
+			sourceTree = "<group>";
+		};
+		D055DBBA2D575F670016D221 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D055DBBD2D575FE40016D221 /* Location.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D055DBBB2D575F7D0016D221 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D055DBC22D576A540016D221 /* LocationsView.swift */,
+				D055DBC62D59A4CB0016D221 /* LocationsListView.swift */,
+				D08C48802D74155C003A76D0 /* LocationPreviewView.swift */,
+				D0A660362D7C7FD80059AEE6 /* LocationMapAnnotationView.swift */,
+				D0A660382D85BE8A0059AEE6 /* LocationsDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D055DBBC2D575F840016D221 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D055DBC42D5772860016D221 /* LocationsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D055DBBF2D5760BC0016D221 /* DataServices */ = {
+			isa = PBXGroup;
+			children = (
+				D055DBC02D5760EA0016D221 /* LocationsDataService.swift */,
+			);
+			path = DataServices;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D0037DD52D397FDB009B6234 /* My-Map */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0037DE42D397FDC009B6234 /* Build configuration list for PBXNativeTarget "My-Map" */;
+			buildPhases = (
+				D0037DD22D397FDB009B6234 /* Sources */,
+				D0037DD32D397FDB009B6234 /* Frameworks */,
+				D0037DD42D397FDB009B6234 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "My-Map";
+			packageProductDependencies = (
+			);
+			productName = "My-Map";
+			productReference = D0037DD62D397FDB009B6234 /* My-Map.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D0037DCE2D397FDA009B6234 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					D0037DD52D397FDB009B6234 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = D0037DD12D397FDB009B6234 /* Build configuration list for PBXProject "My-Map" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0037DCD2D397FDA009B6234;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D0037DD72D397FDB009B6234 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0037DD52D397FDB009B6234 /* My-Map */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D0037DD42D397FDB009B6234 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D055DBB62D575F610016D221 /* Preview Assets.xcassets in Resources */,
+				D055DBB72D575F610016D221 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0037DD22D397FDB009B6234 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D055DBC12D5760EA0016D221 /* LocationsDataService.swift in Sources */,
+				D0A660372D7C7FD80059AEE6 /* LocationMapAnnotationView.swift in Sources */,
+				D0A660392D85BE8A0059AEE6 /* LocationsDetailView.swift in Sources */,
+				D055DBC72D59A4CB0016D221 /* LocationsListView.swift in Sources */,
+				D08C48812D74155C003A76D0 /* LocationPreviewView.swift in Sources */,
+				D055DBC52D5772860016D221 /* LocationsViewModel.swift in Sources */,
+				D055DBB82D575F610016D221 /* ContentView.swift in Sources */,
+				D055DBC32D576A540016D221 /* LocationsView.swift in Sources */,
+				D055DBBE2D575FEE0016D221 /* Location.swift in Sources */,
+				D055DBB92D575F610016D221 /* My_MapApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D0037DE22D397FDC009B6234 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D0037DE32D397FDC009B6234 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D0037DE52D397FDC009B6234 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"My-Map/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "My-Map/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "My Map";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Aryansh.My-Map";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D0037DE62D397FDC009B6234 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"My-Map/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "My-Map/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "My Map";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Aryansh.My-Map";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D0037DD12D397FDB009B6234 /* Build configuration list for PBXProject "My-Map" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0037DE22D397FDC009B6234 /* Debug */,
+				D0037DE32D397FDC009B6234 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0037DE42D397FDC009B6234 /* Build configuration list for PBXNativeTarget "My-Map" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0037DE52D397FDC009B6234 /* Debug */,
+				D0037DE62D397FDC009B6234 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D0037DCE2D397FDA009B6234 /* Project object */;
+}
